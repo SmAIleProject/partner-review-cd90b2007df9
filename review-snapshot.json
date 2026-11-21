@@ -1,9 +1,10 @@
 {
   "date_utc": "2026-11-21",
-  "content_sha256": "2b6c25d2685b9005970a5bd064734dd9fdc3462982469d6a4678603059b6efa0",
-  "revision": "2026-11-21 / 2b6c25d2685b",
+  "content_sha256": "a353c64b314f4adf9ba6b8f7baa6e91679a3018738aa773d040b72ea1ee1977b",
+  "revision": "2026-11-21 / a353c64b314f",
   "files": [
     ".nojekyll",
+    "attachments/debate_padlet_example.png",
     "attachments/es/scenario_ai_arts_13-16_editable.zip",
     "attachments/es/scenario_ai_arts_8-12_editable.zip",
     "attachments/es/scenario_bite_future_13-16_editable.zip",
@@ -57,6 +58,7 @@
     "attachments/pt/scenario_storytelling_8-12_editable.zip",
     "attachments/pt/scenario_training_ai_13-16_editable.zip",
     "attachments/scenario_bite_future_4-7_img2.png",
+    "attachments/storytelling_explorers_infographic.pdf",
     "es/index.html",
     "es/materials.html",
     "es/moocs.html",
