@@ -25,8 +25,16 @@ body.landing { display: block; }
   background: #fff4dc;
 }
 .resource-language { font-size: .85em; font-weight: 400; }
-/* Move fixed back links below the selector and draft notice. */
-body > .back-link { position: static; display: inline-block; margin: .5rem 1rem; }
+/* Keep the return link accessible without covering the language selector. */
+body > .back-link {
+  position: fixed;
+  top: auto;
+  right: auto;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 1000;
+  margin: 0;
+}
 .scenario-page .container { margin-top: 24px; }
 .container h1, .container h2, .container h3, .container h4 { overflow-wrap: anywhere; }
 @media (max-width: 640px) {
