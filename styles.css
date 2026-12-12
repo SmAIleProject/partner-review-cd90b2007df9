@@ -199,6 +199,11 @@ h1 + p {
 
 .site-note .eu-mark { height: 28px; width: auto; }
 
+@media screen and (max-width: 480px) {
+    .site-note { flex-direction: column; }
+    .site-note .logos { flex-wrap: wrap; }
+}
+
 .back-link {
     position: fixed;
     top: 20px;
@@ -362,6 +367,11 @@ th {
     font-weight: 700;
     color: var(--accent);
     border-bottom: 2px solid var(--accent-strong);
+}
+
+.scenario-page .activity-phase {
+    color: #983a09;
+    font-weight: 700;
 }
 
 tr:nth-child(even) {
@@ -827,7 +837,6 @@ body > .back-link { position: fixed; top: auto; right: auto; bottom: 1rem; left:
     body.scenario-page::before,
     body.scenario-page::after { display: none; }
     body.scenario-page > .language-selector,
-    body.scenario-page > .translation-note,
     body.scenario-page > .back-link,
     body.scenario-page .downloads-section,
     body.scenario-page .scenario-pdf-link { display: none !important; }

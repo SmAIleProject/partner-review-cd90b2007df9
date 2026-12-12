@@ -17,13 +17,6 @@ body.landing { display: block; }
 .language-selector a[aria-current="page"] {
   background: #00658b; color: #fff; font-weight: 700;
 }
-.translation-note {
-  text-align: center; font-size: .85rem; color: #555; margin: .5rem 1rem;
-}
-.infographic-note {
-  margin-top: 1rem; padding: .7rem 1rem; border-left: 3px solid #ae7100;
-  background: #fff4dc;
-}
 .resource-language { font-size: .85em; font-weight: 400; }
 /* Keep the return link accessible without covering the language selector. */
 body > .back-link {
