@@ -82,6 +82,15 @@ body.landing .container {
     text-align: center;
 }
 
+body.landing .scenario-guide {
+    max-width: 860px;
+    text-align: left;
+}
+
+.scenario-guide-link a {
+    font-weight: 700;
+}
+
 .container::before {
     content: "";
     position: absolute;

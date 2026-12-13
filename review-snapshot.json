@@ -1,7 +1,7 @@
 {
-  "date_utc": "2026-12-12",
-  "content_sha256": "bec5a2bfc612f8f40b69e93428c3c73f07fca17bf597b58d7eb0ec04c9fec78f",
-  "revision": "2026-12-12 / bec5a2bfc612",
+  "date_utc": "2026-12-13",
+  "content_sha256": "bf816101550fb6620d4fa755759e2521d6eb6314f91c7c3138ca097738679978",
+  "revision": "2026-12-13 / bf816101550f",
   "files": [
     ".nojekyll",
     "assets/infographics/es/3E_AI_Compass_2.pdf",
@@ -87,6 +87,7 @@
     "es/scenario_visual_art_4-7.html",
     "es/scenarios.html",
     "es/tbd.html",
+    "es/using-learning-scenarios.html",
     "fr/index.html",
     "fr/materials.html",
     "fr/moocs.html",
@@ -113,6 +114,7 @@
     "fr/scenario_visual_art_4-7.html",
     "fr/scenarios.html",
     "fr/tbd.html",
+    "fr/using-learning-scenarios.html",
     "hr/index.html",
     "hr/materials.html",
     "hr/moocs.html",
@@ -139,6 +141,7 @@
     "hr/scenario_visual_art_4-7.html",
     "hr/scenarios.html",
     "hr/tbd.html",
+    "hr/using-learning-scenarios.html",
     "index.html",
     "languages.css",
     "languages.js",
@@ -361,6 +364,7 @@
     "pt/scenario_visual_art_4-7.html",
     "pt/scenarios.html",
     "pt/tbd.html",
+    "pt/using-learning-scenarios.html",
     "review-snapshot.json",
     "review.css",
     "review/en/index.html",
@@ -486,6 +490,7 @@
     "teacher_guides/pt/scenario_training_ai_13-16_guide.docx",
     "teacher_guides/pt/scenario_training_ai_4-7_guide.docx",
     "teacher_guides/pt/scenario_training_ai_8-12_guide.docx",
-    "teacher_guides/pt/scenario_visual_art_4-7_guide.docx"
+    "teacher_guides/pt/scenario_visual_art_4-7_guide.docx",
+    "using-learning-scenarios.html"
   ]
 }
