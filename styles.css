@@ -881,3 +881,70 @@ body > .back-link { position: fixed; top: auto; right: auto; bottom: 1rem; left:
     .scenario-page table { max-width: 100%; break-inside: avoid; }
     .scenario-page .site-note { break-inside: avoid; margin-top: 12mm; }
 }
+
+/* Inclusive teaching links and guides */
+.container .sen-panel {
+    margin: 0 auto 1.5rem;
+    padding: 1rem;
+    background: #f0f8fc;
+    border-radius: 14px;
+}
+.container .sen-panel h2 {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    font-size: 1.25rem;
+    color: #114561;
+}
+.container .sen-panel p { margin: .25rem 0 .65rem; font-size: 1rem; }
+.sen-links { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+.container .sen-links a {
+    padding: .45rem .8rem;
+    border-radius: .65rem;
+    background: #fff;
+    border: 1px solid #95b7ca;
+    text-decoration: none;
+    color: #144962;
+    font-size: .96rem;
+    font-weight: bold;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+.container .sen-links a:hover { background: #e2f2fa; text-decoration: underline; }
+.container .sen-entry { font-size: 1rem; text-align: right; margin: .4rem 0 0; }
+.container .sen-entry a { font-weight: bold; color: #104264; }
+body.sen-page > .back-link { position: static; display: inline-block; margin: 1rem 1rem 0; }
+.sen-guide h1 {
+    animation: none;
+    background: none;
+    color: #143b55;
+    -webkit-text-fill-color: currentColor;
+    font-size: clamp(1.6rem, 4vw, 2.45rem);
+    line-height: 1.25;
+}
+.sen-guide .sen-links { justify-content: start; margin: 1rem 0; }
+.sen-guide .sen-card { padding: .25rem 0; }
+.sen-guide .sen-card h2 {
+    font-size: 1.25rem;
+    margin: 1.1rem 0 .75rem;
+    line-height: 1.4;
+    scroll-margin-top: 1rem;
+}
+.sen-card:target, .sen-card:has(h2:target) { background: #f5faff; }
+.sen-guide summary { cursor: pointer; color: #104264; font-weight: bold; padding: .4rem 0; }
+.sen-guide .sen-prompt { border-left: 4px solid #11729d; padding: 1rem; background: #f0f8fc; }
+.sen-guide .logos { flex-wrap: wrap; }
+.sen-guide :focus-visible, .sen-panel a:focus-visible, .sen-entry a:focus-visible {
+    outline: 3px solid #164f80;
+    outline-offset: 2px;
+}
+@media (max-width: 640px) {
+    .sen-guide .sen-links a { flex: 1 1 100%; }
+    .container .sen-entry { text-align: left; }
+}
+@media print {
+    .sen-entry, .sen-links, .sen-page .back-link, .sen-page .language-selector,
+    .sen-page::before, .sen-page::after { display: none !important; }
+    .sen-page .container { box-shadow: none; padding: 0; margin: 0; border: 0; overflow: visible; animation: none; }
+    .sen-card { break-inside: avoid; }
+}
